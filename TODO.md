@@ -1,0 +1,27 @@
+# TODO for Smart Expense Tracker Enhancements
+
+- [x] Create pubspec.yaml with dependencies
+- [x] Create lib/main.dart
+- [x] Create lib/models/expense.dart
+- [x] Create lib/models/category.dart
+- [x] Create lib/providers/expense_provider.dart
+- [x] Create lib/services/hive_service.dart
+- [x] Create lib/screens/home_screen.dart
+- [x] Create lib/screens/add_expense_screen.dart
+- [x] Create lib/screens/insights_screen.dart
+- [x] Create lib/screens/onboarding_screen.dart
+- [x] Create lib/widgets/expense_card.dart
+- [x] Create lib/widgets/pie_chart_widget.dart
+- [x] Create lib/widgets/line_chart_widget.dart
+- [x] Create lib/widgets/insight_card.dart
+- [x] Create assets/animations/ directory
+- [x] Run flutter pub get
+- [x] Run flutter create .
+- [x] Run flutter run to test
+- [x] Enhance Smart Insights: Add percentage increases, trend analysis for all categories
+- [x] Add Animated Dashboard: Animate charts, cards, and UI transitions
+- [x] Update expense_provider.dart with new insight methods
+- [x] Update insight_card.dart for detailed insights display
+- [x] Add animations to home_screen.dart
+- [x] Animate pie_chart_widget.dart and line_chart_widget.dart
+- [x] Test enhanced features
