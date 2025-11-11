@@ -22,9 +22,6 @@ A comprehensive Flutter application for tracking personal expenses with intellig
 - **Responsive Design**: Optimized for mobile devices
 - **Material Design**: Modern UI following Material Design principles
 
-## Screenshots
-
-*(Add screenshots here when available)*
 
 ## Getting Started
 
